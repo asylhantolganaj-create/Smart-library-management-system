@@ -1,0 +1,92 @@
+[
+    {
+        "title": "Abai Zholy 1",
+        "author": "M.Auezov",
+        "year": "1942",
+        "status": "Available"
+    },
+    {
+        "title": "Abai Zholy 2",
+        "author": "M.Auezov",
+        "year": "1947",
+        "status": "Available"
+    },
+    {
+        "title": "Ai men Aisha",
+        "author": "Sh.Murtaza",
+        "year": "1963",
+        "status": "Available"
+    },
+    {
+        "title": "Qyzyl Zhebe",
+        "author": "Sh.Murtaza",
+        "year": "1990",
+        "status": "Available"
+    },
+    {
+        "title": "The Mysterious Affair at Styles",
+        "author": "Agata Christie",
+        "year": "1920",
+        "status": "Available"
+    },
+    {
+        "title": "The Murder on the Links",
+        "author": "Agata Christie",
+        "year": "1923",
+        "status": "Available"
+    },
+    {
+        "title": "On the Origin of Species",
+        "author": "Charles Darwin",
+        "year": "1831",
+        "status": "Available"
+    },
+    {
+        "title": "1984",
+        "author": "GEORGE ORWELL",
+        "year": "1984",
+        "status": "Available"
+    },
+    {
+        "title": "Lord Of The Rings Trilogy",
+        "author": "J. R. R. Tolkien.",
+        "year": "1937",
+        "status": "Available"
+    },
+    {
+        "title": "War And Peace",
+        "author": "LEO TOLSTOY",
+        "year": "1965",
+        "status": "Available"
+    },
+    {
+        "title": "To Kill A Mockingbird",
+        "author": "HARPER LEE",
+        "year": "1960",
+        "status": "Available"
+    },
+    {
+        "title": "Moby-Dick",
+        "author": "HERMAN MELVILLE",
+        "year": "1851",
+        "status": "Available"
+    },
+    {
+        "title": "Little Women",
+        "author": "LOUISA MAY ALCOTT",
+        "year": "1868",
+        "status": "Available"
+    },
+    {
+        "title": "Don Quixote",
+        "author": "MIGUEL DE CERVANTES",
+        "year": "1605",
+        "status": "Available"
+    },
+    {
+        "title": "The Diary of a Young Girl",
+        "author": "ANNE FRANK",
+        "year": "1942",
+        "status": "Available"
+    }
+]
